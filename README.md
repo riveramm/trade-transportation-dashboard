@@ -17,7 +17,7 @@ A one-page Power BI scorecard with:
 - First-pass documentation % by month
 - Destination and mode filters
 
-![Dashboard screenshot](dashboard.png)
+![Dashboard screenshot](tradedashboard.png)
 
 ## What I found
 - On-time delivery is about 89%, and about 91% of shipments clear documents on the first pass.
