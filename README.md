@@ -26,5 +26,10 @@ A one-page Power BI scorecard with:
 - About 4.6% of shipments were held at customs, mostly for document problems that can be prevented.
 - Overbilling totals about $26.6K, with the ocean carriers highest.
 
+## How I'd use this at work
+- Most customs holds came from document problems, so a pre-shipment document check would prevent many of them.
+- Comparing clearance hours by broker shows which brokers to review first.
+- Checking carrier invoices against quotes catches overbilling before it is paid.
+
 ## Tools
 Power BI, Excel
